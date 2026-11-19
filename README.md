@@ -1,10 +1,12 @@
-<h1 align="center">Hi, I'm Maycol Muñoz! 👋</h1>
+<h1 align="center">Hi, I'm Maycol Muñoz 👋</h1>
+
+<h3 align="center">Full-Stack Developer | Laravel · TALL Stack · SaaS</h3>
 
 <p align="left">
-  🚀 Full-Stack Web Developer | Laravel & TALL Stack Enthusiast <br>
-  💻 Building scalable, maintainable, and modern web applications.<br>
-  📌 Specialized in Laravel, Inertia, Livewire, Filament, and RESTful APIs.<br>
-  ☁️ Experienced in designing and developing SaaS products.
+  🚀 Full-Stack Web Developer specializing in Laravel and modern web applications.<br>
+  💻 I build scalable business applications, SaaS platforms, and RESTful APIs.<br>
+  🛠️ Experienced with Laravel, Livewire, Filament, Inertia, Vue, and React.<br>
+  ☁️ Focused on maintainable code, clean architecture, and practical solutions.
 </p>
 
 <h2 align="left">Tools & Technologies</h2>
