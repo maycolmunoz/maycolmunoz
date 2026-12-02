@@ -15,10 +15,3 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=maycolmunoz&label=Profile%20views&color=FF2D20&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/maycolmunoz?style=flat-square&color=4e56a6)
-
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maycolmunoz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maycolmunoz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-<img src="https://streak-stats.demolab.com?user=maycolmunoz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
